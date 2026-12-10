@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "io-uring-buffer-ring-validator"
+version = "1.0.0"
+description = "Deterministic validator and safe reference protocol for shared io_uring buffer rings"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["io_uring_buffer_ring_validator"]
+
+[tool.unittest]
+start-dir = "tests"
+pattern = "test_*.py"
